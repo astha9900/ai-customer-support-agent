@@ -1,0 +1,31 @@
+{
+  "name": "ai-customer-support-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI Customer Support Agent that approves or denies e-commerce refunds using an LLM agent loop over a strict policy engine.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "test:policy": "tsx scripts/test-policy.ts",
+    "test": "npm run test:policy && npm run test:groq",
+    "test:groq": "tsx scripts/test-groq-adapter.ts"
+  },
+  "dependencies": {
+    "next": "^16.3.1",
+    "openai": "^7.5.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.14",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "tailwindcss": "^4.1.14",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
+}

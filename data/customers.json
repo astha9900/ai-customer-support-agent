@@ -1,0 +1,485 @@
+{
+  "_meta": {
+    "source": "NovaCart CRM export (mock)",
+    "note": "Dates are stored as relative day offsets so the demo stays valid on any date. crm.ts resolves them into absolute ISO dates at load time.",
+    "schemaVersion": 3
+  },
+  "customers": [
+    {
+      "id": "CUST-001",
+      "name": "Amara Osei",
+      "email": "amara.osei@example.com",
+      "phone": "+1-415-555-0142",
+      "tier": "standard",
+      "joinedDaysAgo": 420,
+      "lifetimeValueUsd": 612.4,
+      "refundsLast12Months": 0,
+      "chargebacks": 0,
+      "fraudRiskScore": 8,
+      "accountFlag": "none",
+      "notes": "Reliable repeat customer. No prior disputes.",
+      "orders": [
+        {
+          "id": "ORD-1001",
+          "placedDaysAgo": 12,
+          "deliveredDaysAgo": 8,
+          "status": "delivered",
+          "paymentMethod": { "type": "visa_credit", "last4": "4242", "valid": true },
+          "shippingFeeUsd": 5.99,
+          "currency": "USD",
+          "gatewayFlaky": false,
+          "items": [
+            { "id": "ITM-1", "name": "Merino Wool Crew Sweater", "category": "apparel", "unitPriceUsd": 89.0, "quantity": 1, "condition": "unopened", "saleItem": false },
+            { "id": "ITM-2", "name": "Canvas Tote Bag", "category": "accessories", "unitPriceUsd": 24.5, "quantity": 1, "condition": "unopened", "saleItem": false }
+          ]
+        },
+        {
+          "id": "ORD-1002",
+          "placedDaysAgo": 190,
+          "deliveredDaysAgo": 185,
+          "status": "delivered",
+          "paymentMethod": { "type": "visa_credit", "last4": "4242", "valid": true },
+          "shippingFeeUsd": 0,
+          "currency": "USD",
+          "gatewayFlaky": false,
+          "items": [
+            { "id": "ITM-1", "name": "Ceramic Pour-Over Set", "category": "home", "unitPriceUsd": 48.0, "quantity": 1, "condition": "used", "saleItem": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CUST-002",
+      "name": "Daniel Reyes",
+      "email": "daniel.reyes@example.com",
+      "phone": "+1-312-555-0188",
+      "tier": "standard",
+      "joinedDaysAgo": 96,
+      "lifetimeValueUsd": 389.99,
+      "refundsLast12Months": 0,
+      "chargebacks": 0,
+      "fraudRiskScore": 14,
+      "accountFlag": "none",
+      "notes": "Bought a mechanical keyboard, opened a ticket about switch feel 3 weeks after delivery.",
+      "orders": [
+        {
+          "id": "ORD-2001",
+          "placedDaysAgo": 26,
+          "deliveredDaysAgo": 22,
+          "status": "delivered",
+          "paymentMethod": { "type": "mastercard_credit", "last4": "8831", "valid": true },
+          "shippingFeeUsd": 0,
+          "currency": "USD",
+          "gatewayFlaky": false,
+          "items": [
+            { "id": "ITM-1", "name": "Aurora 75% Mechanical Keyboard", "category": "electronics", "unitPriceUsd": 189.99, "quantity": 1, "condition": "used", "saleItem": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CUST-003",
+      "name": "Priya Nair",
+      "email": "priya.nair@example.com",
+      "phone": "+44-20-5555-0117",
+      "tier": "platinum",
+      "joinedDaysAgo": 1340,
+      "lifetimeValueUsd": 11480.25,
+      "refundsLast12Months": 1,
+      "chargebacks": 0,
+      "fraudRiskScore": 5,
+      "accountFlag": "none",
+      "notes": "Platinum since 2023. Highest-value account in the region.",
+      "orders": [
+        {
+          "id": "ORD-3001",
+          "placedDaysAgo": 29,
+          "deliveredDaysAgo": 25,
+          "status": "delivered",
+          "paymentMethod": { "type": "amex_credit", "last4": "1007", "valid": true },
+          "shippingFeeUsd": 0,
+          "currency": "USD",
+          "gatewayFlaky": false,
+          "items": [
+            { "id": "ITM-1", "name": "Lumen 4K Portable Monitor", "category": "electronics", "unitPriceUsd": 329.0, "quantity": 1, "condition": "opened", "saleItem": false }
+          ]
+        },
+        {
+          "id": "ORD-3002",
+          "placedDaysAgo": 6,
+          "deliveredDaysAgo": null,
+          "status": "shipped",
+          "paymentMethod": { "type": "amex_credit", "last4": "1007", "valid": true },
+          "shippingFeeUsd": 12.0,
+          "currency": "USD",
+          "gatewayFlaky": false,
+          "items": [
+            { "id": "ITM-1", "name": "Alpine Down Parka", "category": "apparel", "unitPriceUsd": 410.0, "quantity": 1, "condition": "unopened", "saleItem": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CUST-004",
+      "name": "Marcus Bell",
+      "email": "marcus.bell@example.com",
+      "phone": "+1-702-555-0193",
+      "tier": "standard",
+      "joinedDaysAgo": 21,
+      "lifetimeValueUsd": 2140.0,
+      "refundsLast12Months": 2,
+      "chargebacks": 0,
+      "fraudRiskScore": 82,
+      "accountFlag": "none",
+      "notes": "Risk engine: new account, 6 shipping-address changes in 3 weeks, device fingerprint shared with 4 other accounts.",
+      "orders": [
+        {
+          "id": "ORD-4001",
+          "placedDaysAgo": 9,
+          "deliveredDaysAgo": 5,
+          "status": "delivered",
+          "paymentMethod": { "type": "visa_debit", "last4": "9920", "valid": true },
+          "shippingFeeUsd": 0,
+          "currency": "USD",
+          "gatewayFlaky": false,
+          "items": [
+            { "id": "ITM-1", "name": "Halo Pro Wireless Earbuds", "category": "earbuds", "unitPriceUsd": 219.0, "quantity": 2, "condition": "unopened", "saleItem": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CUST-005",
+      "name": "Lena Fischer",
+      "email": "lena.fischer@example.com",
+      "phone": "+49-30-5555-0164",
+      "tier": "gold",
+      "joinedDaysAgo": 780,
+      "lifetimeValueUsd": 4310.75,
+      "refundsLast12Months": 3,
+      "chargebacks": 0,
+      "fraudRiskScore": 31,
+      "accountFlag": "none",
+      "notes": "Three refunds already this year (sizing issues). Velocity limit reached.",
+      "orders": [
+        {
+          "id": "ORD-5001",
+          "placedDaysAgo": 14,
+          "deliveredDaysAgo": 10,
+          "status": "delivered",
+          "paymentMethod": { "type": "sepa_debit", "last4": "4416", "valid": true },
+          "shippingFeeUsd": 4.5,
+          "currency": "USD",
+          "gatewayFlaky": false,
+          "items": [
+            { "id": "ITM-1", "name": "Trail Runner GT Sneakers", "category": "footwear", "unitPriceUsd": 145.0, "quantity": 1, "condition": "unopened", "saleItem": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CUST-006",
+      "name": "Tobias Grant",
+      "email": "tobias.grant@example.com",
+      "phone": "+1-206-555-0155",
+      "tier": "standard",
+      "joinedDaysAgo": 260,
+      "lifetimeValueUsd": 268.0,
+      "refundsLast12Months": 0,
+      "chargebacks": 0,
+      "fraudRiskScore": 11,
+      "accountFlag": "none",
+      "notes": "Software buyer. Licence key was delivered and activated.",
+      "orders": [
+        {
+          "id": "ORD-6001",
+          "placedDaysAgo": 4,
+          "deliveredDaysAgo": 4,
+          "status": "delivered",
+          "paymentMethod": { "type": "paypal", "last4": "0000", "valid": true },
+          "shippingFeeUsd": 0,
+          "currency": "USD",
+          "gatewayFlaky": false,
+          "items": [
+            { "id": "ITM-1", "name": "PixelForge Studio - 1 Year Licence", "category": "digital", "unitPriceUsd": 149.0, "quantity": 1, "condition": "used", "saleItem": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CUST-007",
+      "name": "Sofia Marchetti",
+      "email": "sofia.marchetti@example.com",
+      "phone": "+39-06-5555-0139",
+      "tier": "gold",
+      "joinedDaysAgo": 610,
+      "lifetimeValueUsd": 2890.4,
+      "refundsLast12Months": 1,
+      "chargebacks": 0,
+      "fraudRiskScore": 9,
+      "accountFlag": "none",
+      "notes": "Beauty category regular. Two open orders, one with a reported defect.",
+      "orders": [
+        {
+          "id": "ORD-7001",
+          "placedDaysAgo": 11,
+          "deliveredDaysAgo": 7,
+          "status": "delivered",
+          "paymentMethod": { "type": "visa_credit", "last4": "3319", "valid": true },
+          "shippingFeeUsd": 3.99,
+          "currency": "USD",
+          "gatewayFlaky": false,
+          "items": [
+            { "id": "ITM-1", "name": "Velvet Bloom Retinol Serum", "category": "beauty", "unitPriceUsd": 78.0, "quantity": 1, "condition": "opened", "saleItem": false }
+          ]
+        },
+        {
+          "id": "ORD-7002",
+          "placedDaysAgo": 20,
+          "deliveredDaysAgo": 16,
+          "status": "delivered",
+          "paymentMethod": { "type": "visa_credit", "last4": "3319", "valid": true },
+          "shippingFeeUsd": 3.99,
+          "currency": "USD",
+          "gatewayFlaky": false,
+          "items": [
+            { "id": "ITM-1", "name": "Aurelia Hydrating Mist", "category": "beauty", "unitPriceUsd": 42.0, "quantity": 1, "condition": "opened", "saleItem": false, "defectReported": true }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CUST-008",
+      "name": "Kenji Watanabe",
+      "email": "kenji.watanabe@example.com",
+      "phone": "+81-3-5555-0121",
+      "tier": "standard",
+      "joinedDaysAgo": 340,
+      "lifetimeValueUsd": 977.3,
+      "refundsLast12Months": 0,
+      "chargebacks": 0,
+      "fraudRiskScore": 12,
+      "accountFlag": "none",
+      "notes": "Bought heavily during the clearance event.",
+      "orders": [
+        {
+          "id": "ORD-8001",
+          "placedDaysAgo": 10,
+          "deliveredDaysAgo": 6,
+          "status": "delivered",
+          "paymentMethod": { "type": "jcb_credit", "last4": "7781", "valid": true },
+          "shippingFeeUsd": 6.5,
+          "currency": "USD",
+          "gatewayFlaky": false,
+          "items": [
+            { "id": "ITM-1", "name": "Nomad Weekender Duffel (Clearance)", "category": "accessories", "unitPriceUsd": 96.0, "quantity": 1, "condition": "unopened", "saleItem": true },
+            { "id": "ITM-2", "name": "Packing Cube Set", "category": "accessories", "unitPriceUsd": 22.0, "quantity": 1, "condition": "unopened", "saleItem": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CUST-009",
+      "name": "Rachel Adeyemi",
+      "email": "rachel.adeyemi@example.com",
+      "phone": "+1-646-555-0170",
+      "tier": "gold",
+      "joinedDaysAgo": 500,
+      "lifetimeValueUsd": 8420.0,
+      "refundsLast12Months": 1,
+      "chargebacks": 0,
+      "fraudRiskScore": 17,
+      "accountFlag": "none",
+      "notes": "Furnishing a new apartment. Large basket sizes.",
+      "orders": [
+        {
+          "id": "ORD-9001",
+          "placedDaysAgo": 13,
+          "deliveredDaysAgo": 9,
+          "status": "delivered",
+          "paymentMethod": { "type": "mastercard_credit", "last4": "2204", "valid": true },
+          "shippingFeeUsd": 0,
+          "currency": "USD",
+          "gatewayFlaky": false,
+          "items": [
+            { "id": "ITM-1", "name": "Meridian Modular Sofa - 3 Seat", "category": "home", "unitPriceUsd": 1299.0, "quantity": 1, "condition": "unopened", "saleItem": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CUST-010",
+      "name": "Owen Fitzgerald",
+      "email": "owen.fitzgerald@example.com",
+      "phone": "+353-1-5555-0102",
+      "tier": "standard",
+      "joinedDaysAgo": 150,
+      "lifetimeValueUsd": 512.6,
+      "refundsLast12Months": 0,
+      "chargebacks": 0,
+      "fraudRiskScore": 10,
+      "accountFlag": "none",
+      "notes": "Changed his mind while the parcel was still in transit.",
+      "orders": [
+        {
+          "id": "ORD-10001",
+          "placedDaysAgo": 3,
+          "deliveredDaysAgo": null,
+          "status": "shipped",
+          "paymentMethod": { "type": "visa_credit", "last4": "6650", "valid": true },
+          "shippingFeeUsd": 7.95,
+          "currency": "USD",
+          "gatewayFlaky": false,
+          "items": [
+            { "id": "ITM-1", "name": "Solstice Espresso Machine", "category": "home", "unitPriceUsd": 249.0, "quantity": 1, "condition": "unopened", "saleItem": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CUST-011",
+      "name": "Chloe Dubois",
+      "email": "chloe.dubois@example.com",
+      "phone": "+33-1-5555-0148",
+      "tier": "standard",
+      "joinedDaysAgo": 410,
+      "lifetimeValueUsd": 1330.9,
+      "refundsLast12Months": 1,
+      "chargebacks": 1,
+      "fraudRiskScore": 46,
+      "accountFlag": "none",
+      "notes": "Filed a chargeback in March instead of contacting support. Bank ruled in the merchant's favour.",
+      "orders": [
+        {
+          "id": "ORD-11001",
+          "placedDaysAgo": 16,
+          "deliveredDaysAgo": 12,
+          "status": "delivered",
+          "paymentMethod": { "type": "visa_credit", "last4": "5512", "valid": true },
+          "shippingFeeUsd": 4.99,
+          "currency": "USD",
+          "gatewayFlaky": false,
+          "items": [
+            { "id": "ITM-1", "name": "Cirrus Linen Bedding Set", "category": "home", "unitPriceUsd": 168.0, "quantity": 1, "condition": "unopened", "saleItem": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CUST-012",
+      "name": "Hassan Karim",
+      "email": "hassan.karim@example.com",
+      "phone": "+971-4-555-0126",
+      "tier": "standard",
+      "joinedDaysAgo": 690,
+      "lifetimeValueUsd": 3105.0,
+      "refundsLast12Months": 0,
+      "chargebacks": 0,
+      "fraudRiskScore": 13,
+      "accountFlag": "none",
+      "notes": "Reported a dead panel on his TV. Photos attached to ticket TCK-4471.",
+      "orders": [
+        {
+          "id": "ORD-12001",
+          "placedDaysAgo": 64,
+          "deliveredDaysAgo": 60,
+          "status": "delivered",
+          "paymentMethod": { "type": "mastercard_credit", "last4": "1188", "valid": true },
+          "shippingFeeUsd": 29.0,
+          "currency": "USD",
+          "gatewayFlaky": true,
+          "items": [
+            { "id": "ITM-1", "name": "Vero 55\" OLED Television", "category": "electronics", "unitPriceUsd": 429.0, "quantity": 1, "condition": "used", "saleItem": false, "defectReported": true }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CUST-013",
+      "name": "Isabel Cortez",
+      "email": "isabel.cortez@example.com",
+      "phone": "+34-91-555-0184",
+      "tier": "standard",
+      "joinedDaysAgo": 75,
+      "lifetimeValueUsd": 240.0,
+      "refundsLast12Months": 0,
+      "chargebacks": 0,
+      "fraudRiskScore": 19,
+      "accountFlag": "none",
+      "notes": "Bought a gift card for a birthday that was cancelled.",
+      "orders": [
+        {
+          "id": "ORD-13001",
+          "placedDaysAgo": 5,
+          "deliveredDaysAgo": 5,
+          "status": "delivered",
+          "paymentMethod": { "type": "visa_credit", "last4": "3390", "valid": true },
+          "shippingFeeUsd": 0,
+          "currency": "USD",
+          "gatewayFlaky": false,
+          "items": [
+            { "id": "ITM-1", "name": "NovaCart Gift Card - $150", "category": "gift_card", "unitPriceUsd": 150.0, "quantity": 1, "condition": "unopened", "saleItem": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CUST-014",
+      "name": "Nathan Brooks",
+      "email": "nathan.brooks@example.com",
+      "phone": "+1-503-555-0111",
+      "tier": "standard",
+      "joinedDaysAgo": 300,
+      "lifetimeValueUsd": 720.0,
+      "refundsLast12Months": 1,
+      "chargebacks": 0,
+      "fraudRiskScore": 22,
+      "accountFlag": "none",
+      "notes": "Already refunded for the tent in the same order. Asking again.",
+      "orders": [
+        {
+          "id": "ORD-14001",
+          "placedDaysAgo": 24,
+          "deliveredDaysAgo": 20,
+          "status": "refunded",
+          "paymentMethod": { "type": "visa_credit", "last4": "7745", "valid": true },
+          "shippingFeeUsd": 0,
+          "currency": "USD",
+          "gatewayFlaky": false,
+          "items": [
+            { "id": "ITM-1", "name": "Basecamp 2P Tent", "category": "outdoor", "unitPriceUsd": 289.0, "quantity": 1, "condition": "unopened", "saleItem": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CUST-015",
+      "name": "Yara Haddad",
+      "email": "yara.haddad@example.com",
+      "phone": "+961-1-555-0173",
+      "tier": "gold",
+      "joinedDaysAgo": 900,
+      "lifetimeValueUsd": 5240.0,
+      "refundsLast12Months": 2,
+      "chargebacks": 0,
+      "fraudRiskScore": 38,
+      "accountFlag": "under_review",
+      "notes": "Account placed under manual review after a bulk-reseller pattern was detected. Trust & Safety case TS-2291 open.",
+      "orders": [
+        {
+          "id": "ORD-15001",
+          "placedDaysAgo": 38,
+          "deliveredDaysAgo": 34,
+          "status": "delivered",
+          "paymentMethod": { "type": "visa_credit", "last4": "9083", "valid": true },
+          "shippingFeeUsd": 0,
+          "currency": "USD",
+          "gatewayFlaky": false,
+          "items": [
+            { "id": "ITM-1", "name": "Cassia Silk Slip Dress", "category": "apparel", "unitPriceUsd": 210.0, "quantity": 3, "condition": "unopened", "saleItem": false }
+          ]
+        }
+      ]
+    }
+  ]
+}
